@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="game-container">
+            <h1 class="game-title">Rock Paper Scissor</h1>
+            <p class="subtitle">Choose one option to play against the computer</p>
+
+            <!-- Scoreboard Section -->
+            <div class="scoreboard">
+                <div class="score-item">
+                    <span class="score-label">You</span>
+                    <span id="user-score" class="score-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Computer</span>
+                    <span id="computer-score" class="score-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Rounds</span>
+                    <span id="rounds-played" class="score-value">0</span>
+                </div>
+            </div>
+
+            <!-- Choice Buttons -->
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">
+                    🪨 Rock
+                </button>
+                <button class="choice-btn" data-choice="paper">
+                    📄 Paper
+                </button>
+                <button class="choice-btn" data-choice="scissor">
+                    ✂️ Scissor
+                </button>
+            </div>
+
+            <!-- Result / Display Area -->
+            <div class="result-panel">
+                <div class="choices-display">
+                    <div id="user-choice-box" class="choice-box">
+                        <h3>You</h3>
+                        <p id="user-choice-text" class="choice-text">-</p>
+                    </div>
+                    <div id="computer-choice-box" class="choice-box">
+                        <h3>Computer</h3>
+                        <p id="computer-choice-text" class="choice-text">-</p>
+                    </div>
+                </div>
+
+                <p id="result-text" class="result-text">
+                    Make your move!
+                </p>
+            </div>
+
+            <!-- Reset Button -->
+            <button id="reset-btn" class="reset-btn">
+                Reset Game
+            </button>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
